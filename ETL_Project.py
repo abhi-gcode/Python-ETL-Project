@@ -5,8 +5,8 @@ import numpy as np
 #create connection to database
 conn = mysql.connector.connect(
     host = 'localhost',
-    user = 'root',
-    password = 'system',
+    user = '',
+    password = '',
     database = 'ecomm'
 )
 
